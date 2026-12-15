@@ -8,7 +8,7 @@
 
 | Мод | Версия | Статус | Скачать |
 |---|---|---|---|
-| ZARA_BoothRecycler | 1.4.0 | используется | [ZIP](Mods/ZARA_BoothRecycler.zip?raw=1) |
+| ZARA_BoothRecycler | 1.5.0 | используется | [ZIP](Mods/ZARA_BoothRecycler.zip?raw=1) |
 | ZARA_CabinetDoors | 1.2.0 | используется | [ZIP](Mods/ZARA_CabinetDoors.zip?raw=1) |
 | ZARA_CrouchEdgeGuard | 1.2.0 | используется | [ZIP](Mods/ZARA_CrouchEdgeGuard.zip?raw=1) |
 | ZARA_ExplosiveDismemberment | 1.1.0 | используется | [ZIP](Mods/ZARA_ExplosiveDismemberment.zip?raw=1) |
