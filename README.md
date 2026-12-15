@@ -1,6 +1,6 @@
 # ZARA · 7 Days to Die
 
-Модов в каталоге — 35. Используется — 23. Остальные сохранены для истории.
+Модов в каталоге — 36. Используется — 23. Остальные сохранены для истории.
 
 Статус определяет, какие моды установят программы для игрока и выделенного сервера. Для ручной установки распакуйте нужный ZIP в папку `Mods`. Зависимости и Undead Legacy устанавливаются отдельно.
 
@@ -41,5 +41,6 @@
 | ZARA_Spikes_Rebalance | 1.0.0 | не используется | [ZIP](Mods/ZARA_Spikes_Rebalance.zip?raw=1) |
 | ZARA_SuitZombie | 0.2.1 | не используется | [ZIP](Mods/ZARA_SuitZombie.zip?raw=1) |
 | ZARA_WorldMap | 0.1.0 | не используется | [ZIP](Mods/ZARA_WorldMap.zip?raw=1) |
+| ZZZ_ZARA_AllActionSkills_300 | 1.1.0 | не используется | [ZIP](Mods/ZZZ_ZARA_AllActionSkills_300.zip?raw=1) |
 | ZZZ_ZARA_KnifeAlmanac | 1.0.4 | не используется | [ZIP](Mods/ZZZ_ZARA_KnifeAlmanac.zip?raw=1) |
 | ZZZ_ZARA_SpearHunter | 1.3.0 | не используется | [ZIP](Mods/ZZZ_ZARA_SpearHunter.zip?raw=1) |
