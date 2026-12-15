@@ -1,6 +1,6 @@
 # ZARA · 7 Days to Die
 
-Модов в каталоге — 36. Используется — 23. Остальные сохранены для истории.
+Модов в каталоге — 36. Используется — 24. Остальные сохранены для истории.
 
 Статус определяет, какие моды установят программы для игрока и выделенного сервера. Для ручной установки распакуйте нужный ZIP в папку `Mods`. Зависимости и Undead Legacy устанавливаются отдельно.
 
@@ -28,6 +28,7 @@
 | ZARA_TempleOfNizova | 0.6.1 | используется | [ZIP](Mods/ZARA_TempleOfNizova.zip?raw=1) |
 | ZARA_TrackedExcavator | 0.7.38 | используется | [ZIP](Mods/ZARA_TrackedExcavator.zip?raw=1) |
 | ZARA_WanderingHordeGS | 1.2.0 | используется | [ZIP](Mods/ZARA_WanderingHordeGS.zip?raw=1) |
+| ZZZ_ZARA_AllActionSkills_300 | 1.1.0 | используется | [ZIP](Mods/ZZZ_ZARA_AllActionSkills_300.zip?raw=1) |
 | ZZZ_ZARA_BladeTraps_MuteImpact_v1_0 | 1.0.0 | используется | [ZIP](Mods/ZZZ_ZARA_BladeTraps_MuteImpact_v1_0.zip?raw=1) |
 | ZZZ_ZARA_CornAndPower | 0.7.3 | используется | [ZIP](Mods/ZZZ_ZARA_CornAndPower.zip?raw=1) |
 | ZZZ_ZARA_Molotov_Almanac_200pct_FIX_v5 | 6.4.0 | используется | [ZIP](Mods/ZZZ_ZARA_Molotov_Almanac_200pct_FIX_v5.zip?raw=1) |
@@ -41,6 +42,5 @@
 | ZARA_Spikes_Rebalance | 1.0.0 | не используется | [ZIP](Mods/ZARA_Spikes_Rebalance.zip?raw=1) |
 | ZARA_SuitZombie | 0.2.1 | не используется | [ZIP](Mods/ZARA_SuitZombie.zip?raw=1) |
 | ZARA_WorldMap | 0.1.0 | не используется | [ZIP](Mods/ZARA_WorldMap.zip?raw=1) |
-| ZZZ_ZARA_AllActionSkills_300 | 1.1.0 | не используется | [ZIP](Mods/ZZZ_ZARA_AllActionSkills_300.zip?raw=1) |
 | ZZZ_ZARA_KnifeAlmanac | 1.0.4 | не используется | [ZIP](Mods/ZZZ_ZARA_KnifeAlmanac.zip?raw=1) |
 | ZZZ_ZARA_SpearHunter | 1.3.0 | не используется | [ZIP](Mods/ZZZ_ZARA_SpearHunter.zip?raw=1) |
