@@ -15,7 +15,7 @@
 | ZARA_InventoryLiquids | 1.0.2 | используется | [ZIP](Mods/ZARA_InventoryLiquids.zip?raw=1) |
 | ZARA_KatzZombie | 1.3.1 | используется | [ZIP](Mods/ZARA_KatzZombie.zip?raw=1) |
 | ZARA_Mute_Traders | 1.0.0 | используется | [ZIP](Mods/ZARA_Mute_Traders.zip?raw=1) |
-| ZARA_PartyGirlPlayer | 1.3.3 | используется | [ZIP](Mods/ZARA_PartyGirlPlayer.zip?raw=1) |
+| ZARA_PartyGirlPlayer | 1.3.4 | используется | [ZIP](Mods/ZARA_PartyGirlPlayer.zip?raw=1) |
 | ZARA_PartyHarvest | 1.0.0 | используется | [ZIP](Mods/ZARA_PartyHarvest.zip?raw=1) |
 | ZARA_PartyVehicleCompass | 1.0.0 | используется | [ZIP](Mods/ZARA_PartyVehicleCompass.zip?raw=1) |
 | ZARA_QuestEnemyElevation | 1.0.0 | используется | [ZIP](Mods/ZARA_QuestEnemyElevation.zip?raw=1) |
