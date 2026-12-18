@@ -32,7 +32,7 @@
   {"Id":"ZARA_WorldMap","Version":"0.1.0","Status":"не используется"},
   {"Id":"ZZZ_ZARA_AllActionSkills_300","Version":"1.4.1","Status":"используется"},
   {"Id":"ZZZ_ZARA_BladeTraps_MuteImpact_v1_0","Version":"1.0.0","Status":"используется"},
-  {"Id":"ZZZ_ZARA_CornAndPower","Version":"0.7.4","Status":"используется"},
+  {"Id":"ZZZ_ZARA_CornAndPower","Version":"0.7.5","Status":"используется"},
   {"Id":"ZZZ_ZARA_KnifeAlmanac","Version":"1.0.4","Status":"не используется"},
   {"Id":"ZZZ_ZARA_Molotov_Almanac_200pct_FIX_v5","Version":"6.4.0","Status":"используется"},
   {"Id":"ZZZ_ZARA_SpearHunter","Version":"1.3.0","Status":"не используется"}
