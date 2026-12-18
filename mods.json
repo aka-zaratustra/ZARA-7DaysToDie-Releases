@@ -22,7 +22,7 @@
   {"Id":"ZARA_ScreamerGS","Version":"1.0.0","Status":"используется"},
   {"Id":"ZARA_ServerAtlas","Version":"1.0.0","Status":"не используется"},
   {"Id":"ZARA_ShellRoads","Version":"1.0.0","Status":"не используется"},
-  {"Id":"ZARA_SickleHarvest","Version":"1.0.0","Status":"не используется"},
+  {"Id":"ZARA_SickleHarvest","Version":"1.0.0","Status":"используется"},
   {"Id":"ZARA_SledgeTracker","Version":"1.0.0","Status":"используется"},
   {"Id":"ZARA_Spikes_Rebalance","Version":"1.0.0","Status":"не используется"},
   {"Id":"ZARA_SuitZombie","Version":"0.2.1","Status":"не используется"},

@@ -1,6 +1,6 @@
 # ZARA · 7 Days to Die
 
-Модов в каталоге — 37. Используется — 24. Остальные сохранены для истории.
+Модов в каталоге — 37. Используется — 25. Остальные сохранены для истории.
 
 Статус определяет, какие моды установят программы для игрока и выделенного сервера. Для ручной установки распакуйте нужный ZIP в папку `Mods`. Зависимости и Undead Legacy устанавливаются отдельно.
 
@@ -24,6 +24,7 @@
 | ZARA_RespawnOnBackpack | 1.0.0 | используется | [ZIP](Mods/ZARA_RespawnOnBackpack.zip?raw=1) |
 | ZARA_Scorpion_Extract_Lite | 1.0.0 | используется | [ZIP](Mods/ZARA_Scorpion_Extract_Lite.zip?raw=1) |
 | ZARA_ScreamerGS | 1.0.0 | используется | [ZIP](Mods/ZARA_ScreamerGS.zip?raw=1) |
+| ZARA_SickleHarvest | 1.0.0 | используется | [ZIP](Mods/ZARA_SickleHarvest.zip?raw=1) |
 | ZARA_SledgeTracker | 1.0.0 | используется | [ZIP](Mods/ZARA_SledgeTracker.zip?raw=1) |
 | ZARA_TempleOfNizova | 0.6.1 | используется | [ZIP](Mods/ZARA_TempleOfNizova.zip?raw=1) |
 | ZARA_TrackedExcavator | 0.7.38 | используется | [ZIP](Mods/ZARA_TrackedExcavator.zip?raw=1) |
@@ -39,7 +40,6 @@
 | ZARA_Scorpion_Bioreactor | 0.7.1 | не используется | [ZIP](Mods/ZARA_Scorpion_Bioreactor.zip?raw=1) |
 | ZARA_ServerAtlas | 1.0.0 | не используется | [ZIP](Mods/ZARA_ServerAtlas.zip?raw=1) |
 | ZARA_ShellRoads | 1.0.0 | не используется | [ZIP](Mods/ZARA_ShellRoads.zip?raw=1) |
-| ZARA_SickleHarvest | 1.0.0 | не используется | [ZIP](Mods/ZARA_SickleHarvest.zip?raw=1) |
 | ZARA_Spikes_Rebalance | 1.0.0 | не используется | [ZIP](Mods/ZARA_Spikes_Rebalance.zip?raw=1) |
 | ZARA_SuitZombie | 0.2.1 | не используется | [ZIP](Mods/ZARA_SuitZombie.zip?raw=1) |
 | ZARA_WorldMap | 0.1.0 | не используется | [ZIP](Mods/ZARA_WorldMap.zip?raw=1) |
