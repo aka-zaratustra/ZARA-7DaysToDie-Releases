@@ -31,7 +31,7 @@
 | ZARA_WanderingHordeGS | 1.2.0 | используется | [ZIP](Mods/ZARA_WanderingHordeGS.zip?raw=1) |
 | ZZZ_ZARA_AllActionSkills_300 | 1.4.1 | используется | [ZIP](Mods/ZZZ_ZARA_AllActionSkills_300.zip?raw=1) |
 | ZZZ_ZARA_BladeTraps_MuteImpact_v1_0 | 1.0.0 | используется | [ZIP](Mods/ZZZ_ZARA_BladeTraps_MuteImpact_v1_0.zip?raw=1) |
-| ZZZ_ZARA_CornAndPower | 0.7.6 | используется | [ZIP](Mods/ZZZ_ZARA_CornAndPower.zip?raw=1) |
+| ZZZ_ZARA_CornAndPower | 0.7.7 | используется | [ZIP](Mods/ZZZ_ZARA_CornAndPower.zip?raw=1) |
 | ZZZ_ZARA_Molotov_Almanac_200pct_FIX_v5 | 6.4.0 | используется | [ZIP](Mods/ZZZ_ZARA_Molotov_Almanac_200pct_FIX_v5.zip?raw=1) |
 | ZARA_BackHoe | 0.5.31 | не используется | [ZIP](Mods/ZARA_BackHoe.zip?raw=1) |
 | ZARA_BarrelPallets | 1.2.0 | не используется | [ZIP](Mods/ZARA_BarrelPallets.zip?raw=1) |
