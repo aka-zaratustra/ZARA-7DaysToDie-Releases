@@ -1,6 +1,6 @@
 # ZARA · 7 Days to Die
 
-Модов в каталоге — 37. Используется — 25. Остальные сохранены для истории.
+Модов в каталоге — 38. Используется — 25. Остальные сохранены для истории.
 
 Статус определяет, какие моды установят программы для игрока и выделенного сервера. Для ручной установки распакуйте нужный ZIP в папку `Mods`. Зависимости и Undead Legacy устанавливаются отдельно.
 
@@ -36,6 +36,7 @@
 | ZARA_BackHoe | 0.5.31 | не используется | [ZIP](Mods/ZARA_BackHoe.zip?raw=1) |
 | ZARA_BarrelPallets | 1.2.0 | не используется | [ZIP](Mods/ZARA_BarrelPallets.zip?raw=1) |
 | ZARA_Concrete_Planks_1to1 | 1.0.0 | не используется | [ZIP](Mods/ZARA_Concrete_Planks_1to1.zip?raw=1) |
+| ZARA_KnucklesIdle | 1.0.0 | не используется | [ZIP](Mods/ZARA_KnucklesIdle.zip?raw=1) |
 | ZARA_Ore_Rebalance | 1.2.0 | не используется | [ZIP](Mods/ZARA_Ore_Rebalance.zip?raw=1) |
 | ZARA_Scorpion_Bioreactor | 0.7.1 | не используется | [ZIP](Mods/ZARA_Scorpion_Bioreactor.zip?raw=1) |
 | ZARA_ServerAtlas | 1.0.0 | не используется | [ZIP](Mods/ZARA_ServerAtlas.zip?raw=1) |
