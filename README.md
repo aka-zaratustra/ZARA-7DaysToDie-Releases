@@ -14,7 +14,7 @@
 | ZARA_ExplosiveDismemberment | 1.1.0 | используется | [ZIP](Mods/ZARA_ExplosiveDismemberment.zip?raw=1) |
 | ZARA_InventoryLiquids | 1.0.2 | используется | [ZIP](Mods/ZARA_InventoryLiquids.zip?raw=1) |
 | ZARA_KatzZombie | 1.3.2 | используется | [ZIP](Mods/ZARA_KatzZombie.zip?raw=1) |
-| ZARA_KnucklesIdle | 1.0.0 | используется | [ZIP](Mods/ZARA_KnucklesIdle.zip?raw=1) |
+| ZARA_KnucklesIdle | 1.1.0 | используется | [ZIP](Mods/ZARA_KnucklesIdle.zip?raw=1) |
 | ZARA_Mute_Traders | 1.0.0 | используется | [ZIP](Mods/ZARA_Mute_Traders.zip?raw=1) |
 | ZARA_PartyGirlPlayer | 1.4.0 | используется | [ZIP](Mods/ZARA_PartyGirlPlayer.zip?raw=1) |
 | ZARA_PartyHarvest | 1.0.0 | используется | [ZIP](Mods/ZARA_PartyHarvest.zip?raw=1) |
